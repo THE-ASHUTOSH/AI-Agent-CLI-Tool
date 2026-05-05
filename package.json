@@ -1,0 +1,19 @@
+{
+  "name": "cli-agent",
+  "version": "1.0.0",
+  "description": "Conversational CLI agent that clones websites using OpenAI + Playwright.",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "postinstall": "playwright install chromium"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "openai": "^4.77.0",
+    "playwright": "^1.49.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
